@@ -1,0 +1,18 @@
+# Subtitles for [Toonworld4all] Oddballs S02E04 1080p HEVC 10bit NF WEB-DL [Hindi-Eng] DD5.1 ESub
+
+Language: eng
+Title: English [SDH]
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/7fb4f5b7b1ef985bead6f095251e82ea.ass
+Filename: ba1adeb9f83da593_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: hin
+Title: Hindi (Latin) [Forced]
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/e98627bb1db8c3fd69af5b75e6d120dd.ass
+Filename: 5915182abbce76d0_hin_1.ass
+
+--------------------------------------------------------------------------------
+

@@ -1,0 +1,380 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.01,0:00:07.18,Default,,0,0,0,,[upbeat music playing]
+Dialogue: 0,0:00:07.26,0:00:08.34,Default,,0,0,0,,[chomps]
+Dialogue: 0,0:00:08.42,0:00:09.55,Default,,0,0,0,,[explosive burp]
+Dialogue: 0,0:00:10.84,0:00:11.80,Default,,0,0,0,,[sniffs]
+Dialogue: 0,0:00:11.88,0:00:13.13,Default,,0,0,0,,[glass breaks]
+Dialogue: 0,0:00:13.21,0:00:17.04,Default,,0,0,0,,{\an8}-[James] Ah! Ah, ah, ah, ah, ah, ah, ah!\N-[Max] Go, go, go, go, go, go, go, ah!
+Dialogue: 0,0:00:17.13,0:00:19.13,Default,,0,0,0,,[loud explosion]
+Dialogue: 0,0:00:19.21,0:00:21.13,Default,,0,0,0,,See? Everything worked out.
+Dialogue: 0,0:00:21.21,0:00:22.34,Default,,0,0,0,,{\an8}[loud crash]
+Dialogue: 0,0:00:22.42,0:00:24.09,Default,,0,0,0,,{\an8}[James laughing]
+Dialogue: 0,0:00:24.17,0:00:26.92,Default,,0,0,0,,{\an8}Aww, I wanna be a letter!
+Dialogue: 0,0:00:28.88,0:00:30.92,Default,,0,0,0,,{\an8}[burps]
+Dialogue: 0,0:00:31.01,0:00:35.93,Default,,0,0,0,,{\an8}[Western showdown music playing]
+Dialogue: 0,0:00:36.51,0:00:39.05,Default,,0,0,0,,{\an8}[school bell ringing]
+Dialogue: 0,0:00:39.13,0:00:41.51,Default,,0,0,0,,{\an8}[loud eating noises]
+Dialogue: 0,0:00:43.01,0:00:43.84,Default,,0,0,0,,{\an8}Huh?
+Dialogue: 0,0:00:48.84,0:00:50.55,Default,,0,0,0,,{\an8}Ugh. Careful, Stuart.
+Dialogue: 0,0:00:50.63,0:00:53.17,Default,,0,0,0,,{\an8}Some of that actually got in your mouth.
+Dialogue: 0,0:00:54.01,0:00:56.59,Default,,0,0,0,,{\an8}Hey. Mind your business.
+Dialogue: 0,0:00:56.67,0:00:59.55,Default,,0,0,0,,{\an8}[loud eating noises continue]
+Dialogue: 0,0:00:59.63,0:01:01.17,Default,,0,0,0,,{\an8}[belt gleaming]
+Dialogue: 0,0:01:01.26,0:01:02.89,Default,,0,0,0,,{\an8}[boots scuffing wood]
+Dialogue: 0,0:01:02.96,0:01:04.21,Default,,0,0,0,,{\an8}[birds caw in the distance]
+Dialogue: 0,0:01:04.30,0:01:05.18,Default,,0,0,0,,{\an8}[horses neigh]
+Dialogue: 0,0:01:05.26,0:01:07.80,Default,,0,0,0,,{\an8}Howdy, partners!
+Dialogue: 0,0:01:07.88,0:01:09.63,Default,,0,0,0,,-[horses neigh in distress]\N-[whip cracks]
+Dialogue: 0,0:01:10.30,0:01:12.63,Default,,0,0,0,,What do y'all think of my new look?
+Dialogue: 0,0:01:12.71,0:01:14.88,Default,,0,0,0,,Always wanted to be a cowboy.
+Dialogue: 0,0:01:14.96,0:01:16.29,Default,,0,0,0,,[Stuart chortles]
+Dialogue: 0,0:01:16.38,0:01:18.13,Default,,0,0,0,,[laughs boisterously]
+Dialogue: 0,0:01:18.21,0:01:19.59,Default,,0,0,0,,Nice hat.
+Dialogue: 0,0:01:19.67,0:01:21.17,Default,,0,0,0,,[Stuart continues laughing]
+Dialogue: 0,0:01:21.26,0:01:22.09,Default,,0,0,0,,[Mr. McFly sighs]
+Dialogue: 0,0:01:22.17,0:01:24.55,Default,,0,0,0,,Oh! Look at him walk into his seat.
+Dialogue: 0,0:01:24.63,0:01:27.34,Default,,0,0,0,,Poor McFly. He thinks it's Halloween.
+Dialogue: 0,0:01:27.42,0:01:30.34,Default,,0,0,0,,No! I bet he's auditioning\Nto be a rodeo clown.
+Dialogue: 0,0:01:30.42,0:01:32.67,Default,,0,0,0,,It doesn't even fit his giant head!
+Dialogue: 0,0:01:32.76,0:01:33.59,Default,,0,0,0,,[Stuart resumes laughing]
+Dialogue: 0,0:01:33.67,0:01:35.71,Default,,0,0,0,,-[Mr. McFly] Oh...\N-[Stuart, while laughing] Oh. Oh. Oh. Oh.
+Dialogue: 0,0:01:38.84,0:01:42.09,Default,,0,0,0,,[Mr. McFly softly crying]
+Dialogue: 0,0:01:43.01,0:01:44.26,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:01:44.34,0:01:47.47,Default,,0,0,0,,Leave the guy alone,\Nyou poor excuse for jello!
+Dialogue: 0,0:01:48.09,0:01:49.01,Default,,0,0,0,,[Stuart abruptly stops laughing]
+Dialogue: 0,0:01:49.09,0:01:51.22,Default,,0,0,0,,[entire class]\NOoh!
+Dialogue: 0,0:01:51.30,0:01:52.47,Default,,0,0,0,,Huh?
+Dialogue: 0,0:01:52.55,0:01:57.84,Default,,0,0,0,,You and me, after school,\Nat the playground. 3:00 p. m.
+Dialogue: 0,0:01:57.92,0:01:59.71,Default,,0,0,0,,We fighting.
+Dialogue: 0,0:01:59.80,0:02:01.26,Default,,0,0,0,,Can't wait.
+Dialogue: 0,0:02:03.13,0:02:04.17,Default,,0,0,0,,Oh...
+Dialogue: 0,0:02:04.26,0:02:06.84,Default,,0,0,0,,What was I thinking standing up for McFly?
+Dialogue: 0,0:02:06.92,0:02:10.25,Default,,0,0,0,,Stuart's gonna beat me into a pulp,\Nroast me over a campfire,
+Dialogue: 0,0:02:10.34,0:02:12.47,Default,,0,0,0,,and turn me into a tasty snack\Nwith crispy skin...
+Dialogue: 0,0:02:12.55,0:02:14.68,Default,,0,0,0,,-Ooh...\N-... and a gooey delicious center.
+Dialogue: 0,0:02:14.76,0:02:17.80,Default,,0,0,0,,That means you're gonna be\Na delicious dead man!
+Dialogue: 0,0:02:17.88,0:02:20.46,Default,,0,0,0,,Which means I gotta start\Nwriting your eulogy.
+Dialogue: 0,0:02:21.34,0:02:22.63,Default,,0,0,0,,[dramatic music begins]
+Dialogue: 0,0:02:22.71,0:02:26.79,Default,,0,0,0,,I'd like to take a moment and talk\Nabout my best friend, James.
+Dialogue: 0,0:02:26.88,0:02:32.38,Default,,0,0,0,,Why not take me?
+Dialogue: 0,0:02:33.01,0:02:35.09,Default,,0,0,0,,[over the P. A. system]\N{\i1}Ah. Good morning, pupils. {\i0}
+Dialogue: 0,0:02:35.17,0:02:37.63,Default,,0,0,0,,{\i1}As I've always wanted to be a clock, {\i0}
+Dialogue: 0,0:02:37.71,0:02:40.71,Default,,0,0,0,,{\i1}today I'll be playing one all over town!{\i0}
+Dialogue: 0,0:02:40.80,0:02:42.18,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:02:42.26,0:02:46.01,Default,,0,0,0,,{\i1}It is now four hours until three o'clock!{\i0}
+Dialogue: 0,0:02:46.09,0:02:47.51,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:02:47.59,0:02:50.38,Default,,0,0,0,,Four hours until Stuart beats me up?
+Dialogue: 0,0:02:50.46,0:02:51.46,Default,,0,0,0,,{\an8}[smacking the floor]
+Dialogue: 0,0:02:51.55,0:02:53.01,Default,,0,0,0,,{\an8}[polishing noises]
+Dialogue: 0,0:02:53.09,0:02:56.63,Default,,0,0,0,,Why do bullies make you wait?
+Dialogue: 0,0:02:56.71,0:02:58.71,Default,,0,0,0,,If Stuart would just beat me up now,
+Dialogue: 0,0:02:58.80,0:03:01.18,Default,,0,0,0,,I'd be home from the hospital\Nin time for dinner.
+Dialogue: 0,0:03:01.26,0:03:04.72,Default,,0,0,0,,But instead,\Nhe insists on scheduling a beat-up time
+Dialogue: 0,0:03:04.80,0:03:07.47,Default,,0,0,0,,that causes the beat-up-ee, aka me,
+Dialogue: 0,0:03:07.55,0:03:11.30,Default,,0,0,0,,a whole day of major\Nanticipation-filled stress!
+Dialogue: 0,0:03:11.38,0:03:12.46,Default,,0,0,0,,You're stressed?
+Dialogue: 0,0:03:12.55,0:03:16.09,Default,,0,0,0,,I can't stop picturing my best friend\Nas a delicious after-school snack!
+Dialogue: 0,0:03:16.76,0:03:21.18,Default,,0,0,0,,Waiting for a bully is like waiting\Nto get a shot at the doctor's.
+Dialogue: 0,0:03:21.26,0:03:24.47,Default,,0,0,0,,The anticipation hurts\Nmore than the injection!
+Dialogue: 0,0:03:24.55,0:03:25.55,Default,,0,0,0,,[James] Uh,
+Dialogue: 0,0:03:25.63,0:03:29.13,Default,,0,0,0,,and Stuart won't even give you a lollipop\Nwhen it's over!
+Dialogue: 0,0:03:29.21,0:03:30.96,Default,,0,0,0,,[loud crushing noises]
+Dialogue: 0,0:03:31.05,0:03:33.80,Default,,0,0,0,,[emotionally] It's so unfair!
+Dialogue: 0,0:03:33.88,0:03:37.09,Default,,0,0,0,,[sighs] If only you could put\Nthat strength towards my protection.
+Dialogue: 0,0:03:37.17,0:03:39.67,Default,,0,0,0,,You'd be the perfect backup\Nfor this fight.
+Dialogue: 0,0:03:39.76,0:03:41.59,Default,,0,0,0,,Uh, what strength?
+Dialogue: 0,0:03:41.67,0:03:43.59,Default,,0,0,0,,-[Echo] Hey! Locker abusers!\N-Huh?
+Dialogue: 0,0:03:43.67,0:03:45.00,Default,,0,0,0,,{\an8}[metal echoing]
+Dialogue: 0,0:03:45.09,0:03:47.13,Default,,0,0,0,,{\an8}[Echo grunting]
+Dialogue: 0,0:03:47.21,0:03:48.46,Default,,0,0,0,,{\an8}[chuckles]
+Dialogue: 0,0:03:48.55,0:03:49.93,Default,,0,0,0,,{\an8}[Echo continues grunting]
+Dialogue: 0,0:03:50.88,0:03:53.34,Default,,0,0,0,,Dr. Squats? Echo?
+Dialogue: 0,0:03:54.42,0:03:55.88,Default,,0,0,0,,Come here.
+Dialogue: 0,0:03:56.01,0:03:57.01,Default,,0,0,0,,-[beep]\N-[electricity crackles]
+Dialogue: 0,0:03:57.09,0:04:01.55,Default,,0,0,0,,[spooky music playing]
+Dialogue: 0,0:04:02.05,0:04:04.18,Default,,0,0,0,,[James and Max yelling]
+Dialogue: 0,0:04:05.38,0:04:07.21,Default,,0,0,0,,Thanks for lending me\Nyour beefy tree trunks.
+Dialogue: 0,0:04:07.30,0:04:10.51,Default,,0,0,0,,Oh. It's just nice for them to be noticed.
+Dialogue: 0,0:04:10.59,0:04:11.88,Default,,0,0,0,,[chuckles]
+Dialogue: 0,0:04:13.09,0:04:14.38,Default,,0,0,0,,'Sup?
+Dialogue: 0,0:04:15.05,0:04:17.84,Default,,0,0,0,,Echo! What was that?
+Dialogue: 0,0:04:17.92,0:04:20.34,Default,,0,0,0,,Oh, I couldn't find a nutcracker\Nand thought Squats' thighs
+Dialogue: 0,0:04:20.42,0:04:21.88,Default,,0,0,0,,would do the job.
+Dialogue: 0,0:04:21.96,0:04:23.71,Default,,0,0,0,,I was right.
+Dialogue: 0,0:04:23.80,0:04:26.93,Default,,0,0,0,,You've had body-swapping technology\Nthis whole time?
+Dialogue: 0,0:04:27.01,0:04:29.39,Default,,0,0,0,,You had walnuts this whole time?
+Dialogue: 0,0:04:30.26,0:04:31.39,Default,,0,0,0,,[James chomps]
+Dialogue: 0,0:04:31.46,0:04:34.21,Default,,0,0,0,,Body-swapping's average tech\Nin the future.
+Dialogue: 0,0:04:34.30,0:04:35.63,Default,,0,0,0,,Nothing to write home about.
+Dialogue: 0,0:04:35.71,0:04:38.17,Default,,0,0,0,,Max! Do you know what this means?
+Dialogue: 0,0:04:38.26,0:04:40.43,Default,,0,0,0,,We can finally swap bodies\Nwith our parents?
+Dialogue: 0,0:04:40.51,0:04:43.43,Default,,0,0,0,,And show them\Nwhat an electric current feels like
+Dialogue: 0,0:04:43.51,0:04:49.22,Default,,0,0,0,,pulsing through one's\Nwrithing experimental body.
+Dialogue: 0,0:04:49.30,0:04:50.80,Default,,0,0,0,,[snorts] No.
+Dialogue: 0,0:04:50.88,0:04:51.71,Default,,0,0,0,,Oh!
+Dialogue: 0,0:04:51.80,0:04:55.22,Default,,0,0,0,,We can put Echo's fearlessness\Ninto your powerful croc body,
+Dialogue: 0,0:04:55.30,0:04:57.63,Default,,0,0,0,,so I have the perfect backup\Nto go against Stuart,
+Dialogue: 0,0:04:57.71,0:04:59.13,Default,,0,0,0,,and I don't have to stress!
+Dialogue: 0,0:04:59.71,0:05:01.59,Default,,0,0,0,,-[Echo yelps]\N-[electricity crackles]
+Dialogue: 0,0:05:01.67,0:05:05.92,Default,,0,0,0,,[spooky music playing]
+Dialogue: 0,0:05:07.26,0:05:09.09,Default,,0,0,0,,Hey! Don't touch my stuff!
+Dialogue: 0,0:05:09.17,0:05:10.55,Default,,0,0,0,,[metal grinding]
+Dialogue: 0,0:05:10.63,0:05:11.51,Default,,0,0,0,,[Echo, in Max's body, chuckles]
+Dialogue: 0,0:05:11.59,0:05:13.97,Default,,0,0,0,,Wow! I didn't know my own strength!
+Dialogue: 0,0:05:14.05,0:05:16.47,Default,,0,0,0,,It's not your strength, it's Max's.
+Dialogue: 0,0:05:16.55,0:05:19.84,Default,,0,0,0,,Mine now. Here, have a swan.
+Dialogue: 0,0:05:20.30,0:05:21.68,Default,,0,0,0,,James. It's happened.
+Dialogue: 0,0:05:21.76,0:05:25.55,Default,,0,0,0,,I've achieved what we both have dreamed\Nabout all our lives!
+Dialogue: 0,0:05:26.21,0:05:27.79,Default,,0,0,0,,I have hair!
+Dialogue: 0,0:05:27.88,0:05:29.76,Default,,0,0,0,,[chuckles]
+Dialogue: 0,0:05:29.84,0:05:34.17,Default,,0,0,0,,I can finally try all the hairstyles\Non my vision board.
+Dialogue: 0,0:05:34.26,0:05:35.39,Default,,0,0,0,,To the salon!
+Dialogue: 0,0:05:35.51,0:05:37.47,Default,,0,0,0,,[Max, in Echo's body, laughs happily]
+Dialogue: 0,0:05:37.55,0:05:41.80,Default,,0,0,0,,{\i1}Oh. It's also now 230 minutes{\i0}\N{\i1}to three o'clock!{\i0}
+Dialogue: 0,0:05:41.88,0:05:42.71,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:05:42.80,0:05:44.30,Default,,0,0,0,,[James silently screams]
+Dialogue: 0,0:05:44.38,0:05:47.88,Default,,0,0,0,,[Stuart laughs diabolically]
+Dialogue: 0,0:05:47.96,0:05:49.54,Default,,0,0,0,,[shakes off]
+Dialogue: 0,0:05:49.63,0:05:51.92,Default,,0,0,0,,Come on, door masher. No more waiting.
+Dialogue: 0,0:05:52.01,0:05:54.43,Default,,0,0,0,,We're gonna challenge Stuart right now!
+Dialogue: 0,0:05:54.51,0:05:55.39,Default,,0,0,0,,Nah, I'm good.
+Dialogue: 0,0:05:55.51,0:05:56.34,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:05:56.42,0:05:57.46,Default,,0,0,0,,I'll buy ya lunch.
+Dialogue: 0,0:05:57.55,0:05:58.38,Default,,0,0,0,,Okay.
+Dialogue: 0,0:05:58.46,0:05:59.88,Default,,0,0,0,,[metal clanks]
+Dialogue: 0,0:06:01.09,0:06:02.80,Default,,0,0,0,,Hmm. Ooh!
+Dialogue: 0,0:06:02.88,0:06:03.80,Default,,0,0,0,,[ominous chord plays]
+Dialogue: 0,0:06:04.96,0:06:06.50,Default,,0,0,0,,[food farting noises]
+Dialogue: 0,0:06:06.59,0:06:08.26,Default,,0,0,0,,Oh, Stuart!
+Dialogue: 0,0:06:08.34,0:06:11.92,Default,,0,0,0,,Me and my backup\Nare ready for you right now!
+Dialogue: 0,0:06:12.01,0:06:14.43,Default,,0,0,0,,Hmm. What backup?
+Dialogue: 0,0:06:15.76,0:06:19.22,Default,,0,0,0,,[uneasy music playing]
+Dialogue: 0,0:06:19.30,0:06:21.18,Default,,0,0,0,,[wolfing down food noisily]
+Dialogue: 0,0:06:21.26,0:06:23.43,Default,,0,0,0,,This is amazing! [gulps]
+Dialogue: 0,0:06:23.51,0:06:24.34,Default,,0,0,0,,Wait.
+Dialogue: 0,0:06:24.42,0:06:26.46,Default,,0,0,0,,Why am I using my hands?
+Dialogue: 0,0:06:27.80,0:06:28.93,Default,,0,0,0,,[crashing noises]
+Dialogue: 0,0:06:29.01,0:06:30.05,Default,,0,0,0,,[Echo, in Max' body, groaning loudly]
+Dialogue: 0,0:06:30.13,0:06:32.05,Default,,0,0,0,,Uh, forget I said anything.
+Dialogue: 0,0:06:32.13,0:06:34.42,Default,,0,0,0,,Still on for the playground at 3:00 p. m. ?
+Dialogue: 0,0:06:34.51,0:06:36.97,Default,,0,0,0,,Ooh, yeah. Did I say 3:00?
+Dialogue: 0,0:06:37.05,0:06:40.30,Default,,0,0,0,,It's actually, uh, Wedgie Wednesday,\Nso I got a lot of people to pull up.
+Dialogue: 0,0:06:40.38,0:06:44.80,Default,,0,0,0,,[laughs] So, uh, gonna have to reschedule\Nyou for, uh, 4:00.
+Dialogue: 0,0:06:44.88,0:06:46.01,Default,,0,0,0,,4:00?
+Dialogue: 0,0:06:46.09,0:06:48.26,Default,,0,0,0,,[clock ticking]
+Dialogue: 0,0:06:48.71,0:06:51.21,Default,,0,0,0,,Don't even think about not showin' up.
+Dialogue: 0,0:06:51.30,0:06:53.97,Default,,0,0,0,,I know where you live.
+Dialogue: 0,0:06:55.13,0:06:58.26,Default,,0,0,0,,Uh... I don’t really, but,\Nbut I can look it up!
+Dialogue: 0,0:06:58.34,0:07:00.51,Default,,0,0,0,,Oh, I guess I gotta learn\Nhow to read a map now.
+Dialogue: 0,0:07:00.59,0:07:01.42,Default,,0,0,0,,[Echo, in Max's body, eating loudly]
+Dialogue: 0,0:07:01.51,0:07:03.47,Default,,0,0,0,,What are you doing?
+Dialogue: 0,0:07:03.55,0:07:05.59,Default,,0,0,0,,You were supposed to be my backup!
+Dialogue: 0,0:07:05.67,0:07:09.80,Default,,0,0,0,,Now I've got 260 minutes\Nof pre-fight stress!
+Dialogue: 0,0:07:12.55,0:07:15.47,Default,,0,0,0,,Wait! If I can swallow trays of food,\N[gulps]
+Dialogue: 0,0:07:15.55,0:07:20.51,Default,,0,0,0,,I'm gonna make every all-you-can-eat place\Nin town regret they ever opened.
+Dialogue: 0,0:07:20.59,0:07:22.76,Default,,0,0,0,,Wait! You're my backup!
+Dialogue: 0,0:07:22.84,0:07:24.92,Default,,0,0,0,,Oh, I'm a dead man.
+Dialogue: 0,0:07:25.84,0:07:27.92,Default,,0,0,0,,No wait, I can still do this.
+Dialogue: 0,0:07:28.01,0:07:30.59,Default,,0,0,0,,All I have to do is find Max,\Nwho has Echo's tech.
+Dialogue: 0,0:07:30.67,0:07:32.84,Default,,0,0,0,,Then I can switch myself into his body.
+Dialogue: 0,0:07:34.26,0:07:38.64,Default,,0,0,0,,Max! Max? Oh, where is he?
+Dialogue: 0,0:07:38.96,0:07:39.79,Default,,0,0,0,,In here, James!
+Dialogue: 0,0:07:42.17,0:07:43.55,Default,,0,0,0,,Max? [gasps]
+Dialogue: 0,0:07:44.09,0:07:45.01,Default,,0,0,0,,'Yello.
+Dialogue: 0,0:07:45.09,0:07:49.38,Default,,0,0,0,,What-what-what-what-what happened?\NWhy are you McFly?
+Dialogue: 0,0:07:49.88,0:07:52.01,Default,,0,0,0,,Do you know how expensive\Na hair salon is?
+Dialogue: 0,0:07:52.96,0:07:54.00,Default,,0,0,0,,I saw the bill.
+Dialogue: 0,0:07:54.09,0:07:55.42,Default,,0,0,0,,[yelps]
+Dialogue: 0,0:07:56.88,0:07:57.84,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:07:57.92,0:08:00.17,Default,,0,0,0,,And I bolted out of Echo's\Nbody really fast!
+Dialogue: 0,0:08:00.34,0:08:02.42,Default,,0,0,0,,[electricity crackling]
+Dialogue: 0,0:08:02.51,0:08:04.05,Default,,0,0,0,,Anyways, now I'm McFly.
+Dialogue: 0,0:08:04.17,0:08:05.63,Default,,0,0,0,,And where's McFly?
+Dialogue: 0,0:08:05.71,0:08:06.92,Default,,0,0,0,,In Echo's body.
+Dialogue: 0,0:08:07.01,0:08:09.34,Default,,0,0,0,,No! No, no, no, no, no! Max!
+Dialogue: 0,0:08:09.88,0:08:10.71,Default,,0,0,0,,Hmm?
+Dialogue: 0,0:08:10.80,0:08:14.47,Default,,0,0,0,,I need Echo's body to use her tech\Nto give myself your body,
+Dialogue: 0,0:08:14.55,0:08:18.05,Default,,0,0,0,,so I won't spend the next two hours\Nfreaking out about fighting Stuart!
+Dialogue: 0,0:08:18.13,0:08:19.84,Default,,0,0,0,,[muffled battle-cry]
+Dialogue: 0,0:08:19.92,0:08:20.80,Default,,0,0,0,,Hold on.
+Dialogue: 0,0:08:20.88,0:08:23.34,Default,,0,0,0,,As McFly, I can use my teacher strength.
+Dialogue: 0,0:08:23.42,0:08:26.55,Default,,0,0,0,,That will be detention for you, Stuart.
+Dialogue: 0,0:08:26.63,0:08:28.80,Default,,0,0,0,,Also, give me apples.
+Dialogue: 0,0:08:28.88,0:08:31.13,Default,,0,0,0,,Stuart isn't afraid of McFly.
+Dialogue: 0,0:08:31.21,0:08:36.59,Default,,0,0,0,,But if I can find McFly,\NI can switch myself into Echo's body.
+Dialogue: 0,0:08:36.67,0:08:39.75,Default,,0,0,0,,Then I'll have Echo's tech\Nand Birdie as my backup!
+Dialogue: 0,0:08:39.84,0:08:40.76,Default,,0,0,0,,[triumphant music]
+Dialogue: 0,0:08:40.84,0:08:44.17,Default,,0,0,0,,Okay. Well, if you need me,\NI'll be at the wig store buying a toupee.
+Dialogue: 0,0:08:45.55,0:08:46.68,Default,,0,0,0,,[quirky music playing]
+Dialogue: 0,0:08:46.76,0:08:50.51,Default,,0,0,0,,Now where would I be\Nif I were a half-man half-fly
+Dialogue: 0,0:08:50.59,0:08:53.63,Default,,0,0,0,,who's regretting his purchase\Nof Western apparel?
+Dialogue: 0,0:08:54.46,0:08:57.13,Default,,0,0,0,,[Western music playing]
+Dialogue: 0,0:08:57.21,0:08:58.50,Default,,0,0,0,,Well, that's convenient.
+Dialogue: 0,0:09:00.13,0:09:01.13,Default,,0,0,0,,[Mr. Mcfly, in Echo's body] Um...
+Dialogue: 0,0:09:01.21,0:09:04.04,Default,,0,0,0,,I-I would like to return this hat.
+Dialogue: 0,0:09:04.13,0:09:05.09,Default,,0,0,0,,[mechanical arm squeaks]
+Dialogue: 0,0:09:05.59,0:09:08.09,Default,,0,0,0,,[threatening music playing]
+Dialogue: 0,0:09:08.17,0:09:11.96,Default,,0,0,0,,Yes, ma'am. No problem, ma'am.\NJust keep that Birdie concealed.
+Dialogue: 0,0:09:13.88,0:09:16.09,Default,,0,0,0,,Well, that was certainly\Neasier than normal.
+Dialogue: 0,0:09:16.17,0:09:19.00,Default,,0,0,0,,Seems strange that you respect\Na little girl more than a fly,
+Dialogue: 0,0:09:19.09,0:09:20.13,Default,,0,0,0,,but I'll take it.
+Dialogue: 0,0:09:20.21,0:09:21.13,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:09:21.21,0:09:26.21,Default,,0,0,0,,A respected guy like me\Nneeds a cowboy hat!
+Dialogue: 0,0:09:26.30,0:09:27.72,Default,,0,0,0,,So you do want the hat?
+Dialogue: 0,0:09:27.80,0:09:30.01,Default,,0,0,0,,You will respect my choices!
+Dialogue: 0,0:09:30.09,0:09:32.13,Default,,0,0,0,,Yes, ma'am! Of course, ma'am.
+Dialogue: 0,0:09:33.51,0:09:34.72,Default,,0,0,0,,Oh, my. I feel so alive.
+Dialogue: 0,0:09:34.80,0:09:36.43,Default,,0,0,0,,[laughing happily]
+Dialogue: 0,0:09:36.51,0:09:37.47,Default,,0,0,0,,This... [gasps]
+Dialogue: 0,0:09:37.55,0:09:40.84,Default,,0,0,0,,This must be what it's like\Nto be respected.
+Dialogue: 0,0:09:42.26,0:09:47.14,Default,,0,0,0,,{\i1}Bing. Bong. {\i0}\N{\i1}It's three hours until four o'clock!{\i0}
+Dialogue: 0,0:09:47.21,0:09:52.13,Default,,0,0,0,,And I'm really enjoying my new hobby\Nof voicing every clock in town. Yes!
+Dialogue: 0,0:09:52.21,0:09:53.59,Default,,0,0,0,,[while laughing] Yes!
+Dialogue: 0,0:09:53.67,0:09:56.09,Default,,0,0,0,,Oh, hey, Mr. McFly.
+Dialogue: 0,0:09:56.17,0:10:00.13,Default,,0,0,0,,Sorry about the mix-up. [chuckles]\NI'll just be switching us and--
+Dialogue: 0,0:10:00.21,0:10:03.09,Default,,0,0,0,,Switch? Ha-ha! Not on your life!
+Dialogue: 0,0:10:03.17,0:10:07.30,Default,,0,0,0,,I have just tasted\Nthe sweet nectar of respect.
+Dialogue: 0,0:10:07.38,0:10:10.21,Default,,0,0,0,,And I want another swig.
+Dialogue: 0,0:10:10.30,0:10:11.26,Default,,0,0,0,,[James] Wait!
+Dialogue: 0,0:10:11.34,0:10:12.80,Default,,0,0,0,,[James] Mr. McFly!
+Dialogue: 0,0:10:13.42,0:10:17.09,Default,,0,0,0,,-Huah! Mr. McFly, plea--\N-Not now, James!
+Dialogue: 0,0:10:17.17,0:10:19.84,Default,,0,0,0,,It is time to strut.
+Dialogue: 0,0:10:19.92,0:10:21.25,Default,,0,0,0,,[grunting] Unh. Uh-huh.
+Dialogue: 0,0:10:21.34,0:10:22.51,Default,,0,0,0,,[snazzy music playing]
+Dialogue: 0,0:10:22.59,0:10:24.13,Default,,0,0,0,,-Oh. Uh-huh.\N-[crowd] Ah!
+Dialogue: 0,0:10:24.21,0:10:26.17,Default,,0,0,0,,Pedestrian respect.
+Dialogue: 0,0:10:26.26,0:10:27.26,Default,,0,0,0,,[cars skidding and crashing]
+Dialogue: 0,0:10:27.34,0:10:28.17,Default,,0,0,0,,Mr. McFly!
+Dialogue: 0,0:10:28.26,0:10:29.43,Default,,0,0,0,,[James yelling]
+Dialogue: 0,0:10:29.51,0:10:31.39,Default,,0,0,0,,[Mr. McFly, in Echo's body, humming]
+Dialogue: 0,0:10:31.46,0:10:33.50,Default,,0,0,0,,Ooh. Uh-huh.
+Dialogue: 0,0:10:33.59,0:10:35.63,Default,,0,0,0,,There it is. Mm-hmm.
+Dialogue: 0,0:10:35.71,0:10:41.13,Default,,0,0,0,,{\i1}Oh! Some great news!{\i0}\N{\i1}It is now two hours until four o'clock. {\i0}
+Dialogue: 0,0:10:41.21,0:10:42.42,Default,,0,0,0,,[James yelps]
+Dialogue: 0,0:10:42.51,0:10:43.34,Default,,0,0,0,,Mm-hmm.
+Dialogue: 0,0:10:43.42,0:10:45.21,Default,,0,0,0,,-Please. Mr. McFly.\N-Mm-hmm.
+Dialogue: 0,0:10:45.30,0:10:48.97,Default,,0,0,0,,Just let me borrow the tech for like an\Nhour and then you can have it back!
+Dialogue: 0,0:10:49.05,0:10:50.97,Default,,0,0,0,,-Uh-huh.\N-[blasts off]
+Dialogue: 0,0:10:55.96,0:10:59.63,Default,,0,0,0,,Bam. Wah. Pow. Hoo! Board game respect.
+Dialogue: 0,0:10:59.71,0:11:00.88,Default,,0,0,0,,Ah!
+Dialogue: 0,0:11:00.96,0:11:01.92,Default,,0,0,0,,Yay!
+Dialogue: 0,0:11:02.01,0:11:04.89,Default,,0,0,0,,{\i1}Bing. Bong. Bing bong. Bing bong. Yeah. {\i0}
+Dialogue: 0,0:11:04.96,0:11:08.38,Default,,0,0,0,,{\i1}It's 30 minutes until four o'clock!{\i0}
+Dialogue: 0,0:11:08.46,0:11:10.09,Default,,0,0,0,,[Mr. McFly, in Echo's body]\NOh. Uh, uh-huh.
+Dialogue: 0,0:11:11.80,0:11:15.38,Default,,0,0,0,,Fine, Mr. McFly! Enjoy your hat!
+Dialogue: 0,0:11:15.46,0:11:18.29,Default,,0,0,0,,I'll just be here anxiously\Ncounting down the minutes
+Dialogue: 0,0:11:18.38,0:11:20.55,Default,,0,0,0,,until Stuart beats me up.
+Dialogue: 0,0:11:21.51,0:11:24.59,Default,,0,0,0,,What? You're getting bullied\Nby Stuart too, partner?
+Dialogue: 0,0:11:24.67,0:11:28.09,Default,,0,0,0,,Were you not in your own class?\NI stood up for you!
+Dialogue: 0,0:11:28.88,0:11:32.42,Default,,0,0,0,,Oh. McFly. McFly, what have you become?
+Dialogue: 0,0:11:32.51,0:11:35.89,Default,,0,0,0,,Has this great girl power changed me?
+Dialogue: 0,0:11:35.96,0:11:38.50,Default,,0,0,0,,Made me lose sight of the respect
+Dialogue: 0,0:11:38.59,0:11:42.30,Default,,0,0,0,,that a common boy deserves?
+Dialogue: 0,0:11:42.88,0:11:44.71,Default,,0,0,0,,Hey! Enough self-reflection!
+Dialogue: 0,0:11:44.80,0:11:46.72,Default,,0,0,0,,I'm about to die because of you!
+Dialogue: 0,0:11:46.80,0:11:49.43,Default,,0,0,0,,So I need you to take\Nyour newfound swagger
+Dialogue: 0,0:11:49.51,0:11:52.09,Default,,0,0,0,,and be my backup, so I can stop stressing!
+Dialogue: 0,0:11:52.17,0:11:53.34,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:11:53.42,0:11:56.55,Default,,0,0,0,,As Loudspeaker as my witness,
+Dialogue: 0,0:11:56.63,0:11:59.71,Default,,0,0,0,,I will honor your pathetic squeamishness,
+Dialogue: 0,0:11:59.80,0:12:04.68,Default,,0,0,0,,of which I played a tiny role in,\Nand be your backup.
+Dialogue: 0,0:12:04.76,0:12:10.09,Default,,0,0,0,,But first, you'll need to look more\Nintimidating for the disrespect-or.
+Dialogue: 0,0:12:15.71,0:12:19.54,Default,,0,0,0,,I'm not sure I can wear this\Nin public, Mr. McFly.
+Dialogue: 0,0:12:19.63,0:12:23.63,Default,,0,0,0,,You own it, James. He will respect it.
+Dialogue: 0,0:12:25.13,0:12:26.38,Default,,0,0,0,,-[Western showdown music playing]\N-Hmm.
+Dialogue: 0,0:12:26.46,0:12:31.34,Default,,0,0,0,,{\i1}The time is now 4:00 p. m. Bong! Bong!{\i0}
+Dialogue: 0,0:12:31.42,0:12:34.05,Default,,0,0,0,,{\i1}Time for whatever event{\i0}\N{\i1}everyone's talking about, {\i0}
+Dialogue: 0,0:12:34.13,0:12:36.13,Default,,0,0,0,,{\i1}but won't fill me in on, {\i0}
+Dialogue: 0,0:12:36.21,0:12:38.59,Default,,0,0,0,,{\i1}which I should probably{\i0}\N{\i1}be concerned about. {\i0}
+Dialogue: 0,0:12:38.67,0:12:41.80,Default,,0,0,0,,{\i1}But yeah, yeah, who cares? I'm a clock!{\i0}
+Dialogue: 0,0:12:41.88,0:12:46.96,Default,,0,0,0,,Hey! That's a good look for me.
+Dialogue: 0,0:12:51.30,0:12:53.43,Default,,0,0,0,,Huh? Ugh.
+Dialogue: 0,0:12:57.21,0:12:59.21,Default,,0,0,0,,That's right, Stuart.
+Dialogue: 0,0:12:59.30,0:13:05.09,Default,,0,0,0,,Old James made it to four o'clock\Nwithout dying of a panic attack.
+Dialogue: 0,0:13:05.17,0:13:07.88,Default,,0,0,0,,Bet you weren't expecting that, huh?
+Dialogue: 0,0:13:07.96,0:13:11.25,Default,,0,0,0,,Bet you thought I would crack\Nunder the pressure of time,
+Dialogue: 0,0:13:11.34,0:13:12.88,Default,,0,0,0,,didn't you?
+Dialogue: 0,0:13:12.96,0:13:17.38,Default,,0,0,0,,But now I'm here\Nand the tables have turned.
+Dialogue: 0,0:13:17.46,0:13:18.59,Default,,0,0,0,,Huh?
+Dialogue: 0,0:13:18.67,0:13:19.50,Default,,0,0,0,,[loud stomping]
+Dialogue: 0,0:13:19.59,0:13:22.30,Default,,0,0,0,,[Stuart grunting]
+Dialogue: 0,0:13:22.38,0:13:23.21,Default,,0,0,0,,-Ah!\N-Not the face!
+Dialogue: 0,0:13:23.92,0:13:27.30,Default,,0,0,0,,Oh heck yeah, you're here!\NOh, and you brought Echo.
+Dialogue: 0,0:13:27.38,0:13:28.63,Default,,0,0,0,,Uh, she's the worst!
+Dialogue: 0,0:13:29.88,0:13:32.21,Default,,0,0,0,,Great thinkin'.\NThe more backup we have, the better.
+Dialogue: 0,0:13:32.71,0:13:35.54,Default,,0,0,0,,Wait, what? The more backup we have?
+Dialogue: 0,0:13:35.63,0:13:38.21,Default,,0,0,0,,What? Oh, I thought we\Nwere gonna fight you!
+Dialogue: 0,0:13:38.30,0:13:39.84,Default,,0,0,0,,Why would you think that?
+Dialogue: 0,0:13:39.92,0:13:41.59,Default,,0,0,0,,You're a bully!
+Dialogue: 0,0:13:41.67,0:13:42.75,Default,,0,0,0,,[donkey noises]
+Dialogue: 0,0:13:42.84,0:13:44.09,Default,,0,0,0,,That's fair. But no,
+Dialogue: 0,0:13:44.17,0:13:46.63,Default,,0,0,0,,I got myself into a bit of a pickle\Nwith some scary kids
+Dialogue: 0,0:13:46.71,0:13:48.29,Default,,0,0,0,,who wanted to fight me this afternoon.
+Dialogue: 0,0:13:49.09,0:13:50.67,Default,,0,0,0,,Oh, I was so stressed out about it.
+Dialogue: 0,0:13:50.76,0:13:54.43,Default,,0,0,0,,But then I saw you stand up\Nfor Mr. McFly and I thought,
+Dialogue: 0,0:13:54.51,0:13:57.68,Default,,0,0,0,,"Huh, that's a good guy\Nwho could have my back too. "
+Dialogue: 0,0:13:59.01,0:14:01.43,Default,,0,0,0,,That is insane!
+Dialogue: 0,0:14:01.51,0:14:03.59,Default,,0,0,0,,Wait a minute.\NWho are you scared of?
+Dialogue: 0,0:14:03.67,0:14:05.34,Default,,0,0,0,,Ah! Them!
+Dialogue: 0,0:14:05.42,0:14:07.84,Default,,0,0,0,,[birds cawing in the background]
+Dialogue: 0,0:14:07.92,0:14:11.88,Default,,0,0,0,,4:00 p. m. , Stuart. Time to pay up\Nfor those cookies you stole.
+Dialogue: 0,0:14:11.96,0:14:13.79,Default,,0,0,0,,It said free samples. Ah.
+Dialogue: 0,0:14:13.88,0:14:15.30,Default,,0,0,0,,That's who you're scared of?
+Dialogue: 0,0:14:15.38,0:14:16.34,Default,,0,0,0,,[whips cracks]
+Dialogue: 0,0:14:16.42,0:14:17.25,Default,,0,0,0,,[all gasp]
+Dialogue: 0,0:14:19.96,0:14:20.92,Default,,0,0,0,,-[all gasp]\N-[Stuart] Yeah!
+Dialogue: 0,0:14:21.17,0:14:22.42,Default,,0,0,0,,Tarnation!
+Dialogue: 0,0:14:22.51,0:14:23.39,Default,,0,0,0,,[boots sound off]
+Dialogue: 0,0:14:23.46,0:14:24.38,Default,,0,0,0,,I'm out.
+Dialogue: 0,0:14:25.76,0:14:27.97,Default,,0,0,0,,Ah! Please! I'm not his backup!
+Dialogue: 0,0:14:28.05,0:14:28.88,Default,,0,0,0,,Hey!
+Dialogue: 0,0:14:29.80,0:14:31.30,Default,,0,0,0,,[both whine]
+Dialogue: 0,0:14:31.96,0:14:33.09,Default,,0,0,0,,[whip cracking]
+Dialogue: 0,0:14:33.17,0:14:34.75,Default,,0,0,0,,[both scream]
+Dialogue: 0,0:14:44.21,0:14:45.59,Default,,0,0,0,,Oh, what happened?
+Dialogue: 0,0:14:46.09,0:14:47.84,Default,,0,0,0,,Troop girls.
+Dialogue: 0,0:14:47.96,0:14:49.04,Default,,0,0,0,,Ugh.
+Dialogue: 0,0:14:49.13,0:14:50.88,Default,,0,0,0,,Huh. Surprised there isn't more blood.
+Dialogue: 0,0:14:50.96,0:14:54.13,Default,,0,0,0,,You know, today was a lot of fun.
+Dialogue: 0,0:14:54.21,0:14:57.88,Default,,0,0,0,,What if the four of us teamed up\Nfor more adventures?
+Dialogue: 0,0:14:58.51,0:15:01.47,Default,,0,0,0,,Oh. Uh, sorry, Mr. McFly,
+Dialogue: 0,0:15:01.55,0:15:04.34,Default,,0,0,0,,but we're kind of a trio type deal.
+Dialogue: 0,0:15:04.42,0:15:07.42,Default,,0,0,0,,But if one of us dies,\Nyou're the first person I'll call.
+Dialogue: 0,0:15:07.51,0:15:08.55,Default,,0,0,0,,-[beeps]\N-Hey!
+Dialogue: 0,0:15:08.63,0:15:10.71,Default,,0,0,0,,Yay! My body!
+Dialogue: 0,0:15:10.80,0:15:14.68,Default,,0,0,0,,[spooky music playing]
+Dialogue: 0,0:15:19.46,0:15:21.50,Default,,0,0,0,,[gasps] My hat.
+Dialogue: 0,0:15:22.80,0:15:25.38,Default,,0,0,0,,Oh-oh! My hat! It fits!
+Dialogue: 0,0:15:25.46,0:15:28.71,Default,,0,0,0,,Wait, you had hat-growing technology\Nthis whole time?
+Dialogue: 0,0:15:28.80,0:15:30.59,Default,,0,0,0,,[scoffs] Of course.
+Dialogue: 0,0:15:32.01,0:15:33.01,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:15:33.09,0:15:38.76,Default,,0,0,0,,Respect! Huh. A respected\Ncowboy needs backup.
+Dialogue: 0,0:15:38.84,0:15:41.22,Default,,0,0,0,,-[eating food noisily]\N-[whip cracks]
+Dialogue: 0,0:15:42.55,0:15:44.68,Default,,0,0,0,,Ayee! Come on, partner!
+Dialogue: 0,0:15:44.76,0:15:48.89,Default,,0,0,0,,No! Aww.
+Dialogue: 0,0:15:49.46,0:15:52.21,Default,,0,0,0,,Well, I guess I should probably learn\Nsome kind of lesson
+Dialogue: 0,0:15:52.30,0:15:54.47,Default,,0,0,0,,about not judging books by their cover,
+Dialogue: 0,0:15:54.55,0:15:56.59,Default,,0,0,0,,or not to anticipate the worst, but--
+Dialogue: 0,0:15:56.67,0:15:59.30,Default,,0,0,0,,{\i1}Ah! Good evening. Good evening. {\i0}
+Dialogue: 0,0:15:59.38,0:16:02.63,Default,,0,0,0,,{\i1}There are now 20 hours and three minutes{\i0}
+Dialogue: 0,0:16:02.71,0:16:05.84,Default,,0,0,0,,{\i1}left under James's detention. {\i0}
+Dialogue: 0,0:16:06.46,0:16:07.75,Default,,0,0,0,,Detention?
+Dialogue: 0,0:16:07.84,0:16:12.72,Default,,0,0,0,,{\i1}For fighting! See you in 20 hours{\i0}\N{\i1}and two minutes! Tick, tock. {\i0}
+Dialogue: 0,0:16:12.80,0:16:15.68,Default,,0,0,0,,Yeah. You'll see me in detention.
+Dialogue: 0,0:16:15.76,0:16:16.76,Default,,0,0,0,,-Hey!\N[James laughing]
+Dialogue: 0,0:16:16.84,0:16:17.80,Default,,0,0,0,,{\an8}[electricity crackling]
+Dialogue: 0,0:16:17.88,0:16:19.88,Default,,0,0,0,,{\an8}[Western showdown music playing]
+Dialogue: 0,0:16:45.55,0:16:47.97,Default,,0,0,0,,[Mr. McFly] {\i1}You will respect my choices!{\i0}
